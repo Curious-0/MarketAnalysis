@@ -1,0 +1,11 @@
+pair_rank,product_a_key,product_b_key,product_a_id,product_b_id,product_a_name,product_b_name,category_a,category_b,involves_rare_item,total_eligible_baskets,baskets_a,baskets_b,pair_baskets,support_a,support_b,pair_support,conf_a_to_b,conf_b_to_a,lift,leverage,qualifies_default
+1,24,30,SKU-124,SKU-130,Basmati Rice,Chicken Breast,Pantry & Dry Goods,Meat & Deli,N,2400,149,184,101,0.06208333,0.07666667,0.04208333,0.67785235,0.54891304,8.84155238,0.03732361,Y
+2,25,26,SKU-125,SKU-126,Peanut Butter,Strawberry Jam,Pantry & Dry Goods,Pantry & Dry Goods,N,2400,161,152,90,0.06708333,0.06333333,0.0375,0.55900621,0.59210526,8.82641386,0.03325139,Y
+3,7,25,SKU-107,SKU-125,Whole Wheat Bagels,Peanut Butter,Bakery,Pantry & Dry Goods,N,2400,97,161,57,0.04041667,0.06708333,0.02375,0.58762887,0.35403727,8.75968496,0.02103872,Y
+4,7,26,SKU-107,SKU-126,Whole Wheat Bagels,Strawberry Jam,Bakery,Pantry & Dry Goods,N,2400,97,152,49,0.04041667,0.06333333,0.02041667,0.50515464,0.32236842,7.97612588,0.01785694,Y
+5,5,25,SKU-105,SKU-125,Salted Butter,Peanut Butter,Dairy & Eggs,Pantry & Dry Goods,N,2400,104,161,54,0.04333333,0.06708333,0.0225,0.51923077,0.33540373,7.740086,0.01959306,Y
+6,5,26,SKU-105,SKU-126,Salted Butter,Strawberry Jam,Dairy & Eggs,Pantry & Dry Goods,N,2400,104,152,50,0.04333333,0.06333333,0.02083333,0.48076923,0.32894737,7.59109312,0.01808889,Y
+7,11,27,SKU-111,SKU-127,Hass Avocados,Tortilla Chips,Produce,Snacks & Confectionery,N,2400,226,245,163,0.09416667,0.10208333,0.06791667,0.72123894,0.66530612,7.06519776,0.05830382,Y
+8,21,22,SKU-121,SKU-122,Artisan Pasta,Marinara Sauce,Pantry & Dry Goods,Pantry & Dry Goods,N,2400,275,232,186,0.11458333,0.09666667,0.0775,0.67636364,0.80172414,6.9968652,0.06642361,Y
+9,27,28,SKU-127,SKU-128,Tortilla Chips,Chunky Salsa,Snacks & Confectionery,Snacks & Confectionery,N,2400,245,208,148,0.10208333,0.08666667,0.06166667,0.60408163,0.71153846,6.97017268,0.05281944,Y
+10,11,28,SKU-111,SKU-128,Hass Avocados,Chunky Salsa,Produce,Snacks & Confectionery,N,2400,226,208,127,0.09416667,0.08666667,0.05291667,0.5619469,0.61057692,6.48400272,0.04475556,Y

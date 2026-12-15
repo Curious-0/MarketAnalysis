@@ -1,0 +1,40 @@
+{
+  "name": "Retail Product Affinity & Market Basket Theme",
+  "dataColors": [
+    "#0284C7",
+    "#0D9488",
+    "#6366F1",
+    "#F59E0B",
+    "#EC4899",
+    "#10B981",
+    "#8B5CF6",
+    "#EA580C",
+    "#1D4ED8",
+    "#64748B"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#0284C7",
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#EF4444",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ]
+      }
+    }
+  }
+}

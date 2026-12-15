@@ -1,0 +1,5 @@
+store_key,store_id,store_name,region,channel
+1,STR-01,Downtown Flagship,Urban Core,In-Store
+2,STR-02,Suburban Market,North Suburbs,In-Store
+3,STR-03,Westside Express,West Metro,In-Store
+4,STR-04,FreshCart Online,Metro Delivery,E-Commerce

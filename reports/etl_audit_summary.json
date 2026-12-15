@@ -1,0 +1,25 @@
+{
+  "raw_lines_ingested": 7011,
+  "quarantined_invalid_lines": 40,
+  "quarantine_reason_breakdown": {
+    "NON_COMPLETED_STATUS_VOID": 13,
+    "NON_COMPLETED_STATUS_CANCELLED": 13,
+    "MISSING_OR_UNKNOWN_PRODUCT_ID": 7,
+    "MISSING_BASKET_ID": 7
+  },
+  "valid_lines_post_quarantine": 6971,
+  "exact_duplicate_lines_removed": 89,
+  "lines_after_exact_dedup": 6882,
+  "repeated_basket_product_lines_merged": 100,
+  "baskets_with_merged_duplicate_skus": 98,
+  "text_labels_normalized": 278,
+  "curated_fact_basket_items_rows": 6782,
+  "total_valid_baskets": 2400,
+  "single_item_baskets": 432,
+  "multi_item_baskets": 1968,
+  "single_item_basket_pct": 18.0,
+  "distinct_products_active": 35,
+  "total_units_sold": 9088,
+  "total_revenue_usd": 42819.92,
+  "avg_distinct_items_per_basket": 2.826
+}

@@ -1,0 +1,121 @@
+{
+  "thresholds": {
+    "min_support": 0.015,
+    "min_confidence": 0.2,
+    "min_lift": 1.2,
+    "min_pair_baskets": 20
+  },
+  "total_eligible_baskets": 2400,
+  "single_item_baskets": 432,
+  "multi_item_baskets": 1968,
+  "distinct_active_products": 35,
+  "total_observed_unordered_pairs": 501,
+  "qualifying_unordered_pairs": 71,
+  "total_directional_rules": 1002,
+  "qualifying_directional_rules": 131,
+  "rare_item_pairs_unfiltered": 58,
+  "rare_item_pairs_qualifying": 0,
+  "max_unfiltered_rare_lift": 200.0,
+  "top10_pairs": [
+    {
+      "pair_rank": 1,
+      "product_a_name": "Basmati Rice",
+      "product_b_name": "Chicken Breast",
+      "pair_baskets": 101,
+      "pair_support": 0.04208333,
+      "conf_a_to_b": 0.67785235,
+      "conf_b_to_a": 0.54891304,
+      "lift": 8.84155238
+    },
+    {
+      "pair_rank": 2,
+      "product_a_name": "Peanut Butter",
+      "product_b_name": "Strawberry Jam",
+      "pair_baskets": 90,
+      "pair_support": 0.0375,
+      "conf_a_to_b": 0.55900621,
+      "conf_b_to_a": 0.59210526,
+      "lift": 8.82641386
+    },
+    {
+      "pair_rank": 3,
+      "product_a_name": "Whole Wheat Bagels",
+      "product_b_name": "Peanut Butter",
+      "pair_baskets": 57,
+      "pair_support": 0.02375,
+      "conf_a_to_b": 0.58762887,
+      "conf_b_to_a": 0.35403727,
+      "lift": 8.75968496
+    },
+    {
+      "pair_rank": 4,
+      "product_a_name": "Whole Wheat Bagels",
+      "product_b_name": "Strawberry Jam",
+      "pair_baskets": 49,
+      "pair_support": 0.02041667,
+      "conf_a_to_b": 0.50515464,
+      "conf_b_to_a": 0.32236842,
+      "lift": 7.97612588
+    },
+    {
+      "pair_rank": 5,
+      "product_a_name": "Salted Butter",
+      "product_b_name": "Peanut Butter",
+      "pair_baskets": 54,
+      "pair_support": 0.0225,
+      "conf_a_to_b": 0.51923077,
+      "conf_b_to_a": 0.33540373,
+      "lift": 7.740086
+    },
+    {
+      "pair_rank": 6,
+      "product_a_name": "Salted Butter",
+      "product_b_name": "Strawberry Jam",
+      "pair_baskets": 50,
+      "pair_support": 0.02083333,
+      "conf_a_to_b": 0.48076923,
+      "conf_b_to_a": 0.32894737,
+      "lift": 7.59109312
+    },
+    {
+      "pair_rank": 7,
+      "product_a_name": "Hass Avocados",
+      "product_b_name": "Tortilla Chips",
+      "pair_baskets": 163,
+      "pair_support": 0.06791667,
+      "conf_a_to_b": 0.72123894,
+      "conf_b_to_a": 0.66530612,
+      "lift": 7.06519776
+    },
+    {
+      "pair_rank": 8,
+      "product_a_name": "Artisan Pasta",
+      "product_b_name": "Marinara Sauce",
+      "pair_baskets": 186,
+      "pair_support": 0.0775,
+      "conf_a_to_b": 0.67636364,
+      "conf_b_to_a": 0.80172414,
+      "lift": 6.9968652
+    },
+    {
+      "pair_rank": 9,
+      "product_a_name": "Tortilla Chips",
+      "product_b_name": "Chunky Salsa",
+      "pair_baskets": 148,
+      "pair_support": 0.06166667,
+      "conf_a_to_b": 0.60408163,
+      "conf_b_to_a": 0.71153846,
+      "lift": 6.97017268
+    },
+    {
+      "pair_rank": 10,
+      "product_a_name": "Hass Avocados",
+      "product_b_name": "Chunky Salsa",
+      "pair_baskets": 127,
+      "pair_support": 0.05291667,
+      "conf_a_to_b": 0.5619469,
+      "conf_b_to_a": 0.61057692,
+      "lift": 6.48400272
+    }
+  ]
+}

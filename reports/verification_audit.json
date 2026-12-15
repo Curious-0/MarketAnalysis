@@ -1,0 +1,32 @@
+{
+  "verification_status": "PASSED",
+  "execution_engine_note": "Executed ANSI/Oracle-equivalent self-join SQL in Python sqlite3 against curated CSVs; Oracle scripts in sql/oracle/ mirror this exact logic for Oracle 19c/21c.",
+  "thresholds_verified": {
+    "min_support": 0.015,
+    "min_confidence": 0.2,
+    "min_lift": 1.2,
+    "min_pair_baskets": 20
+  },
+  "python_eligible_baskets": 2400,
+  "sql_eligible_baskets": 2400,
+  "single_item_baskets": 432,
+  "single_item_baskets_producing_pairs": 0,
+  "duplicate_basket_product_rows_in_fact": 0,
+  "python_all_unordered_pairs": 501,
+  "sql_all_unordered_pairs": 501,
+  "python_qualifying_pairs": 71,
+  "sql_qualifying_pairs": 71,
+  "python_qualifying_directional_rules": 131,
+  "sql_qualifying_directional_rules": 131,
+  "missing_in_sql": 0,
+  "missing_in_python": 0,
+  "pair_count_mismatches": 0,
+  "baskets_a_mismatches": 0,
+  "baskets_b_mismatches": 0,
+  "qualification_flag_mismatches": 0,
+  "max_abs_diff_pair_support": 0.0,
+  "max_abs_diff_conf_a_to_b": 0.0,
+  "max_abs_diff_conf_b_to_a": 0.0,
+  "max_abs_diff_lift": 0.0,
+  "top10_exact_match": true
+}

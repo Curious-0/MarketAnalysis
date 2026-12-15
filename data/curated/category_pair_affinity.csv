@@ -1,0 +1,29 @@
+category_a,category_b,baskets_a,baskets_b,pair_baskets,pair_support,conf_a_to_b,conf_b_to_a,lift
+Beverages,Dairy & Eggs,781,966,384,0.16,0.491677,0.397516,1.221559
+Bakery,Dairy & Eggs,630,966,337,0.140417,0.534921,0.348861,1.328995
+Dairy & Eggs,Produce,966,1038,324,0.135,0.335404,0.312139,0.7755
+Produce,Snacks & Confectionery,1038,470,283,0.117917,0.27264,0.602128,1.392203
+Dairy & Eggs,Pantry & Dry Goods,966,724,259,0.107917,0.268116,0.357735,0.888782
+Bakery,Beverages,630,781,249,0.10375,0.395238,0.318822,1.21456
+Pantry & Dry Goods,Produce,724,1038,242,0.100833,0.334254,0.233141,0.772842
+Beverages,Produce,781,1038,194,0.080833,0.248399,0.186898,0.574334
+Meat & Deli,Produce,364,1038,190,0.079167,0.521978,0.183044,1.206886
+Meat & Deli,Pantry & Dry Goods,364,724,162,0.0675,0.445055,0.223757,1.47532
+Bakery,Pantry & Dry Goods,630,724,162,0.0675,0.257143,0.223757,0.852407
+Bakery,Meat & Deli,630,364,136,0.056667,0.215873,0.373626,1.423339
+Dairy & Eggs,Meat & Deli,966,364,123,0.05125,0.127329,0.337912,0.839533
+Bakery,Produce,630,1038,107,0.044583,0.169841,0.103083,0.392697
+Beverages,Snacks & Confectionery,781,470,95,0.039583,0.121639,0.202128,0.621135
+Beverages,Meat & Deli,781,364,58,0.024167,0.074264,0.159341,0.489651
+Bakery,Snacks & Confectionery,630,470,57,0.02375,0.090476,0.121277,0.462006
+Beverages,Pantry & Dry Goods,781,724,52,0.021667,0.066581,0.071823,0.220712
+Pantry & Dry Goods,Snacks & Confectionery,724,470,42,0.0175,0.058011,0.089362,0.296227
+Dairy & Eggs,Snacks & Confectionery,966,470,36,0.015,0.037267,0.076596,0.1903
+Meat & Deli,Snacks & Confectionery,364,470,14,0.005833,0.038462,0.029787,0.196399
+Dairy & Eggs,Gourmet Specialty,966,17,9,0.00375,0.009317,0.529412,1.315309
+Gourmet Specialty,Produce,17,1038,8,0.003333,0.470588,0.007707,1.088065
+Gourmet Specialty,Pantry & Dry Goods,17,724,6,0.0025,0.352941,0.008287,1.169971
+Beverages,Gourmet Specialty,781,17,6,0.0025,0.007682,0.352941,1.084582
+Gourmet Specialty,Snacks & Confectionery,17,470,5,0.002083,0.294118,0.010638,1.501877
+Bakery,Gourmet Specialty,630,17,4,0.001667,0.006349,0.235294,0.896359
+Gourmet Specialty,Meat & Deli,17,364,3,0.00125,0.176471,0.008242,1.163542

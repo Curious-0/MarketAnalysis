@@ -1,0 +1,36 @@
+product_key,product_id,product_name,category_name,department_name,unit_price,is_rare_item
+1,SKU-101,Whole Milk,Dairy & Eggs,Fresh,3.79,N
+2,SKU-102,Greek Yogurt,Dairy & Eggs,Fresh,4.49,N
+3,SKU-103,Free-Range Eggs,Dairy & Eggs,Fresh,4.99,N
+4,SKU-104,Cheddar Cheese,Dairy & Eggs,Fresh,4.29,N
+5,SKU-105,Salted Butter,Dairy & Eggs,Fresh,4.19,N
+6,SKU-106,Sourdough Bread,Bakery,Fresh,4.59,N
+7,SKU-107,Whole Wheat Bagels,Bakery,Fresh,3.99,N
+8,SKU-108,Butter Croissants,Bakery,Fresh,5.29,N
+9,SKU-109,Tortilla Wraps,Bakery,Fresh,3.49,N
+10,SKU-110,Organic Bananas,Produce,Fresh,1.89,N
+11,SKU-111,Hass Avocados,Produce,Fresh,2.99,N
+12,SKU-112,Baby Spinach,Produce,Fresh,3.49,N
+13,SKU-113,Roma Tomatoes,Produce,Fresh,2.79,N
+14,SKU-114,Fresh Cilantro,Produce,Fresh,1.49,N
+15,SKU-115,Red Onions,Produce,Fresh,1.99,N
+16,SKU-116,Honeycrisp Apples,Produce,Fresh,4.49,N
+17,SKU-117,Ground Coffee,Beverages,Beverages,9.99,N
+18,SKU-118,Oat Milk,Beverages,Beverages,4.29,N
+19,SKU-119,Sparkling Water,Beverages,Beverages,5.49,N
+20,SKU-120,Orange Juice,Beverages,Beverages,4.49,N
+21,SKU-121,Artisan Pasta,Pantry & Dry Goods,Center Store,2.99,N
+22,SKU-122,Marinara Sauce,Pantry & Dry Goods,Center Store,4.29,N
+23,SKU-123,Extra Virgin Olive Oil,Pantry & Dry Goods,Center Store,11.99,N
+24,SKU-124,Basmati Rice,Pantry & Dry Goods,Center Store,5.49,N
+25,SKU-125,Peanut Butter,Pantry & Dry Goods,Center Store,4.79,N
+26,SKU-126,Strawberry Jam,Pantry & Dry Goods,Center Store,3.99,N
+27,SKU-127,Tortilla Chips,Snacks & Confectionery,Center Store,3.99,N
+28,SKU-128,Chunky Salsa,Snacks & Confectionery,Center Store,3.49,N
+29,SKU-129,Dark Chocolate Bar,Snacks & Confectionery,Center Store,3.79,N
+30,SKU-130,Chicken Breast,Meat & Deli,Fresh,8.99,N
+31,SKU-131,Smoked Turkey Slices,Meat & Deli,Fresh,5.99,N
+32,SKU-132,Saffron Threads,Gourmet Specialty,Center Store,14.99,Y
+33,SKU-133,Cardamom Pods,Gourmet Specialty,Center Store,6.99,Y
+34,SKU-134,White Truffle Oil,Gourmet Specialty,Center Store,18.99,Y
+35,SKU-135,Ceremonial Matcha,Gourmet Specialty,Beverages,16.49,Y

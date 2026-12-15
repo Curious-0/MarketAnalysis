@@ -1,0 +1,135 @@
+/* ============================================================================
+   Market Basket Analysis: Retail Product Affinity — DAX Measures Library
+   ============================================================================ */
+
+// 1. Basket & Assortment KPIs (from FACT_BASKETS & FACT_BASKET_ITEMS)
+Total Baskets =
+COUNTROWS ( FACT_BASKETS )
+
+Single-Item Baskets =
+CALCULATE (
+    COUNTROWS ( FACT_BASKETS ),
+    FACT_BASKETS[is_single_item_basket] = "Y"
+)
+
+Multi-Item Baskets =
+CALCULATE (
+    COUNTROWS ( FACT_BASKETS ),
+    FACT_BASKETS[is_single_item_basket] = "N"
+)
+
+Single-Item Basket % =
+DIVIDE ( [Single-Item Baskets], [Total Baskets], 0 )
+
+Distinct Active Products =
+DISTINCTCOUNT ( FACT_BASKET_ITEMS[product_key] )
+
+Total Basket Revenue =
+SUM ( FACT_BASKETS[basket_revenue] )
+
+Avg Basket Value =
+DIVIDE ( [Total Basket Revenue], [Total Baskets], 0 )
+
+Avg Distinct Items per Basket =
+AVERAGE ( FACT_BASKETS[distinct_item_count] )
+
+// 2. What-If Threshold Parameters (Create via Modeling -> New Parameter -> Numeric Range)
+//    pMinSupport    : 0.002 to 0.080 step 0.002 (Default: 0.015)
+//    pMinConfidence : 0.05  to 0.80  step 0.05  (Default: 0.20)
+//    pMinLift       : 1.00  to 6.00  step 0.20  (Default: 1.20)
+//    pMinPairCount  : 5     to 100   step 5     (Default: 20)
+
+Min Support Threshold = SELECTEDVALUE ( 'pMinSupport'[pMinSupport Value], 0.015 )
+Min Confidence Threshold = SELECTEDVALUE ( 'pMinConfidence'[pMinConfidence Value], 0.20 )
+Min Lift Threshold = SELECTEDVALUE ( 'pMinLift'[pMinLift Value], 1.20 )
+Min Pair Baskets Threshold = SELECTEDVALUE ( 'pMinPairCount'[pMinPairCount Value], 20 )
+
+// 3. Pair & Rule Qualification Measures (evaluating PRODUCT_PAIR_AFFINITY & ASSOCIATION_RULES)
+Pair Qualifies Filter =
+VAR _MinSup = [Min Support Threshold]
+VAR _MinConf = [Min Confidence Threshold]
+VAR _MinLift = [Min Lift Threshold]
+VAR _MinCnt = [Min Pair Baskets Threshold]
+VAR _MaxConf = MAX ( MAX ( PRODUCT_PAIR_AFFINITY[conf_a_to_b] ), MAX ( PRODUCT_PAIR_AFFINITY[conf_b_to_a] ) )
+RETURN
+IF (
+    MAX ( PRODUCT_PAIR_AFFINITY[pair_support] ) >= _MinSup
+        && MAX ( PRODUCT_PAIR_AFFINITY[pair_baskets] ) >= _MinCnt
+        && MAX ( PRODUCT_PAIR_AFFINITY[lift] ) >= _MinLift
+        && _MaxConf >= _MinConf,
+    1,
+    0
+)
+
+Qualifying Item Pairs =
+SUMX (
+    PRODUCT_PAIR_AFFINITY,
+    VAR _MinSup = [Min Support Threshold]
+    VAR _MinConf = [Min Confidence Threshold]
+    VAR _MinLift = [Min Lift Threshold]
+    VAR _MinCnt = [Min Pair Baskets Threshold]
+    VAR _MaxConf = MAX ( PRODUCT_PAIR_AFFINITY[conf_a_to_b], PRODUCT_PAIR_AFFINITY[conf_b_to_a] )
+    RETURN
+    IF (
+        PRODUCT_PAIR_AFFINITY[pair_support] >= _MinSup
+            && PRODUCT_PAIR_AFFINITY[pair_baskets] >= _MinCnt
+            && PRODUCT_PAIR_AFFINITY[lift] >= _MinLift
+            && _MaxConf >= _MinConf,
+        1,
+        0
+    )
+)
+
+Qualifying Association Rules =
+SUMX (
+    ASSOCIATION_RULES,
+    IF (
+        ASSOCIATION_RULES[pair_support] >= [Min Support Threshold]
+            && ASSOCIATION_RULES[pair_baskets] >= [Min Pair Baskets Threshold]
+            && ASSOCIATION_RULES[confidence] >= [Min Confidence Threshold]
+            && ASSOCIATION_RULES[lift] >= [Min Lift Threshold],
+        1,
+        0
+    )
+)
+
+// 4. Matrix & Scatterplot Measures (for Product-Pair Matrix Visual)
+Matrix Lift Value =
+VAR _MinSup = [Min Support Threshold]
+VAR _MinConf = [Min Confidence Threshold]
+VAR _MinLift = [Min Lift Threshold]
+VAR _MinCnt = [Min Pair Baskets Threshold]
+RETURN
+CALCULATE (
+    AVERAGE ( ASSOCIATION_RULES[lift] ),
+    FILTER (
+        ASSOCIATION_RULES,
+        ASSOCIATION_RULES[pair_support] >= _MinSup
+            && ASSOCIATION_RULES[pair_baskets] >= _MinCnt
+            && ASSOCIATION_RULES[confidence] >= _MinConf
+            && ASSOCIATION_RULES[lift] >= _MinLift
+    )
+)
+
+Matrix Confidence Value =
+VAR _MinSup = [Min Support Threshold]
+VAR _MinConf = [Min Confidence Threshold]
+VAR _MinLift = [Min Lift Threshold]
+VAR _MinCnt = [Min Pair Baskets Threshold]
+RETURN
+CALCULATE (
+    AVERAGE ( ASSOCIATION_RULES[confidence] ),
+    FILTER (
+        ASSOCIATION_RULES,
+        ASSOCIATION_RULES[pair_support] >= _MinSup
+            && ASSOCIATION_RULES[pair_baskets] >= _MinCnt
+            && ASSOCIATION_RULES[confidence] >= _MinConf
+            && ASSOCIATION_RULES[lift] >= _MinLift
+    )
+)
+
+Selected Pair Support = AVERAGE ( PRODUCT_PAIR_AFFINITY[pair_support] )
+Selected Pair Lift = AVERAGE ( PRODUCT_PAIR_AFFINITY[lift] )
+Selected Conf A to B = AVERAGE ( PRODUCT_PAIR_AFFINITY[conf_a_to_b] )
+Selected Conf B to A = AVERAGE ( PRODUCT_PAIR_AFFINITY[conf_b_to_a] )
+Selected Pair Baskets = SUM ( PRODUCT_PAIR_AFFINITY[pair_baskets] )
